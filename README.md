@@ -10,12 +10,13 @@
 </br>
 <div align="center">
 
-<sub>wip</sub>
+<sub>big back chud (me) wip</sub>
 </br>
 <sub>
 
 
 <div align="center">
+<img src="https://github.com/user-attachments/assets/a4ba672a-0113-48d7-ba31-3e100f62ba61"/>
 
 <sub>　　　　
 
