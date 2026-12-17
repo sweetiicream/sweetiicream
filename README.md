@@ -18,18 +18,22 @@
 <div align="center">
 <img src="https://github.com/user-attachments/assets/a4ba672a-0113-48d7-ba31-3e100f62ba61"/>
 
-<sub>　　　　
+<br>
+<br>
+<br>
+<br>
+<br>
 
-<div align="center">
-
-
-<sub></sub>
 
 <div align="right">
-</br>
-　<sub>
-</br>　
 
+<details>
+<summary><sub><strong>ac</strong></sub></summary>
+  <div align="right">
+    <br>
+
+<sub><strong>frippity<strong></sub>
+</details>
 
 
 <!--
